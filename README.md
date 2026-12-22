@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://noah-development.netlify.app">
+<a href="https://noahdevelopment.com">
   <img src="./assets/banner.svg" width="100%" alt="Noah, Web & Mobile Developer, building for Africa" />
 </a>
 
@@ -17,11 +17,11 @@ I build digital products designed for **African users and businesses** 🌍
 
 - 🎯 **Focus:** full-stack web (React · Next.js · NestJS) and mobile apps
 - 🔭 **Currently:** working on innovative projects
-- 🌐 **Portfolio:** [noah-development.netlify.app](https://noah-development.netlify.app)
+- 🌐 **Portfolio:** [noahdevelopment.com](https://noahdevelopment.com)
 - 📫 **Email:** [ngandeu.noe27@gmail.com](mailto:ngandeu.noe27@gmail.com)
 
 <p>
-  <a href="https://noah-development.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=netlify&logoColor=009E49" alt="Portfolio" /></a>
+  <a href="https://noahdevelopment.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=netlify&logoColor=009E49" alt="Portfolio" /></a>
   <a href="mailto:ngandeu.noe27@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=FCD116" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Noahdev27&style=for-the-badge&color=CE1126&label=Views" alt="Profile views" />
 </p>
